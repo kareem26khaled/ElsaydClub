@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نادي الصيد الرياضي بالمحلة الكبرى | EL-SAID SPORTING CLUB</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+  
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="bg-[#061324] text-slate-100 antialiased selection:bg-sky-500 selection:text-white">
+
+  <!-- الهيدر -->
+
+
+<header id="mainHeader"
+  class="sticky top-0 z-30 bg-[#07162b]/95 backdrop-blur border-b border-sky-900/50 transition-colors">
+
+  <div class="max-w-[1440px] mx-auto px-4 py-2.5">
+
+    <!-- Main Header Row -->
+    <div class="flex items-center justify-between gap-3">
+
+      <!-- Logo -->
+      <a href="#home" class="flex items-center gap-2.5 shrink-0">
+        <img src="assets/logo.png"
+          alt="شعار نادي الصيد بالمحلة الكبرى"
+          class="w-11 h-11 rounded-full object-cover border border-amber-400/60 bg-sky-950" />
+
+        <div class="leading-tight">
+          <div class="font-bold text-sm sm:text-base text-white header-title"
+            data-i18n="clubName">
+            نادي الصيد الرياضي بالمحلة الكبرى
+          </div>
+          <div class="text-[11px] text-sky-300/80 hidden sm:block">
+            EL-SAID Sporting Club
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden xl:flex flex-1 items-center justify-center gap-3 text-[13px] nav-links">
+        <a href="#home" class="whitespace-nowrap hover:text-amber-400 transition" data-i18n="navHome">الرئيسية</a>
+        <a href="#about" class="whitespace-nowrap hover:text-amber-400 transition" data-i18n="navAbout">عن النادي</a>
+        <a href="#news" class="whitespace-nowrap hover:text-amber-400 transition" data-i18n="navNews">الأخبار</a>
+        <a href="#board" class="whitespace-nowrap hover:text-amber-400 transition" data-i18n="navBoard">مجلس الإدارة</a>
+        <a href="#sports" class="whitespace-nowrap hover:text-amber-400 transition" data-i18n="navSports">الرياضات والمرافق</a>
+        <a href="#events" class="whitespace-nowrap hover:text-amber-400 transition" data-i18n="navEvents">الفعاليات</a>
+        <a href="#gallery" class="whitespace-nowrap hover:text-amber-400 transition" data-i18n="navGallery">معرض الصور</a>
+        <a href="#contact" class="whitespace-nowrap hover:text-amber-400 transition" data-i18n="navContact">تواصل معنا</a>
+      </nav>
+
+      <!-- Header Buttons -->
+      <div class="flex items-center gap-2 shrink-0">
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuToggle" type="button"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          class="xl:hidden w-10 h-10 rounded-lg border border-sky-700/70 bg-[#0b2140] text-white text-2xl flex items-center justify-center hover:bg-sky-900 transition">
+          ☰
+        </button>
+
+        <!-- Dark Mode -->
+        <button id="themeToggle" type="button"
+          aria-label="تبديل الوضع الليلي والنهاري"
+          class="min-w-[90px] h-10 px-3 rounded-lg border border-sky-700/70 bg-[#0b2140] hover:bg-sky-900 text-white text-xs sm:text-sm font-medium flex items-center justify-center whitespace-nowrap transition">
+          DARK MODE
+        </button>
+
+        <!-- Language -->
+        <button id="langToggle" type="button"
+          class="min-w-[75px] h-10 px-3 rounded-lg border border-sky-700/70 bg-[#0b2140] hover:bg-sky-900 text-white text-xs sm:text-sm font-medium flex items-center justify-center whitespace-nowrap transition">
+          English
+        </button>
+
+        <!-- Contact -->
+        <a href="#contact"
+          class="hidden sm:flex min-w-[105px] h-10 px-3 rounded-lg bg-sky-600 hover:bg-sky-500 text-xs sm:text-sm font-semibold text-white items-center justify-center whitespace-nowrap transition"
+          data-i18n="navContact">
+          تواصل معنا
+        </a>
+
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Menu -->
+    <nav id="mobileMenu"
+      class="hidden xl:hidden mt-3 py-3 px-3 rounded-xl bg-[#0a1d38] border border-sky-900/60 flex-col gap-1 text-sm nav-links">
+
+      <a href="#home" class="mobile-link" data-i18n="navHome">الرئيسية</a>
+      <a href="#about" class="mobile-link" data-i18n="navAbout">عن النادي</a>
+      <a href="#news" class="mobile-link" data-i18n="navNews">الأخبار</a>
+      <a href="#board" class="mobile-link" data-i18n="navBoard">مجلس الإدارة</a>
+      <a href="#sports" class="mobile-link" data-i18n="navSports">الرياضات والمرافق</a>
+      <a href="#events" class="mobile-link" data-i18n="navEvents">الفعاليات</a>
+      <a href="#gallery" class="mobile-link" data-i18n="navGallery">معرض الصور</a>
+      <a href="#contact" class="mobile-link" data-i18n="navContact">تواصل معنا</a>
+
+    </nav>
+
+  </div>
+</header>
+
+
+
+  <!-- القسم الأول: تعريف النادي مع الخلفية واللوجو -->
+  <section id="home"
+    class="hero-section relative min-h-[520px] flex items-center border-b border-sky-950 overflow-hidden">
+    <!-- صورة الخلفية من مشروعك -->
+    <img src="assets/52.webp" alt="خلفية نادي الصيد الرياضي بالمحلة الكبرى"
+      class="absolute inset-0 w-full h-full object-cover" />
+    <!-- طبقة تظليل لقراءة النص بوضوح -->
+    <div class="hero-overlay absolute inset-0 bg-gradient-to-l from-[#051122]/90 via-[#071830]/75 to-[#051122]/65">
+    </div>
+
+    <div id="about" class="relative z-10 max-w-7xl mx-auto w-full px-4 py-14">
+      <div class="flex flex-col-reverse lg:flex-row items-center justify-between gap-10">
+        <!-- النصوص والأزرار -->
+        <div class="max-w-2xl text-right">
+          <h1 class="text-3xl sm:text-5xl font-extrabold text-white leading-tight mb-4" data-i18n="heroTitle">
+            أهلاً بكم في نادي الصيد الرياضي بالمحلة الكبرى
+          </h1>
+          <p class="text-base sm:text-lg text-slate-200 mb-1" data-i18n="heroDesc">
+            مجتمع رياضي واجتماعي يجمع أعضاءه وأسرهم.
+          </p>
+          <p class="text-sm text-sky-200/80 mb-7">EL-SAID Sporting Club</p>
+
+          <div class="flex flex-wrap gap-3">
+            <a href="#sports"
+              class="px-5 py-2.5 rounded-lg bg-[#07162b]/90 hover:bg-sky-950 border border-slate-500/50 text-sm font-semibold text-white transition"
+              data-i18n="btnExplore">
+              اكتشف النادي
+            </a>
+            <a href="#events"
+              class="px-5 py-2.5 rounded-lg bg-[#07162b]/80 hover:bg-sky-950 border border-slate-500/40 text-sm font-semibold text-slate-200 transition"
+              data-i18n="btnLatest">
+              آخر الأخبار
+            </a>
+          </div>
+        </div>
+
+        <!-- اللوجو بجانب التعريف -->
+        <div class="shrink-0">
+          <img src="assets/logo.png" alt="شعار نادي الصيد الرياضي بالمحلة الكبرى"
+            class="w-44 h-44 sm:w-56 sm:h-56 rounded-full object-cover shadow-2xl border-2 border-amber-400/50 bg-[#07162b]/70 p-1" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="elsobky" class="py-16 md:py-20 bg-[#0b1728] text-white">
+    <div class="container mx-auto px-5 sm:px-6">
+
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-14 items-center">
+
+        <!-- صورة المستشار محمد السبكي -->
+        <div class="flex justify-center items-center">
+          <div class="w-full max-w-[400px] bg-black/40 p-3 sm:p-5 rounded-2xl shadow-2xl border border-[#c9a45c]/30">
+
+            <div
+              class="w-full h-[380px] sm:h-[450px] md:h-[480px] flex items-center justify-center overflow-hidden rounded-xl bg-black/20">
+
+              <img src="assets/elsobky.png" alt="المستشار محمد السبكي" class="w-full h-full object-contain grayscale"
+                style="filter: grayscale(100%);" loading="lazy">
+
+            </div>
+          </div>
+        </div>
+
+        <!-- النص -->
+        <div class="text-right flex flex-col justify-center">
+
+          <span class="text-[#c9a45c] text-sm font-semibold tracking-widest">
+            ذكرى خالدة
+          </span>
+
+          <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mt-4 mb-5 leading-tight">
+            المستشار محمد السبكي
+          </h2>
+
+          <h3 class="text-lg sm:text-xl text-[#c9a45c] font-semibold mb-6 leading-relaxed">
+            الرئيس الراحل لنادي الصيد الرياضي بالمحلة الكبرى
+          </h3>
+
+          <p class="text-gray-300 text-base sm:text-lg leading-8 sm:leading-9">
+            تخليدًا لذكرى المستشار محمد السبكي، أحد الرموز التي تركت
+            بصمة مميزة في تاريخ نادي الصيد الرياضي بالمحلة الكبرى،
+            نستذكر بكل تقدير ما قدمه من جهود وعطاء لخدمة النادي
+            وأعضائه، وستظل سيرته حاضرة في ذاكرة أسرة النادي.
+          </p>
+
+          <p class="text-[#c9a45c] text-base sm:text-lg font-semibold mt-7">
+            رحمه الله وأسكنه فسيح جناته.
+          </p>
+
+          <div class="w-20 h-1 bg-[#c9a45c] mt-6 rounded-full"></div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- الأخبار -->
+  <section id="news" class="max-w-7xl mx-auto px-4 py-14 border-b border-sky-950">
+
+    <div class="mb-8">
+      <span class="text-amber-400 text-sm font-semibold">آخر المستجدات</span>
+
+      <h2 class="text-2xl md:text-3xl font-extrabold text-white inline-block pb-2 border-b-2 border-amber-400 mt-2">
+        أخبار النادي
+      </h2>
+
+      <p class="text-slate-400 mt-2 text-sm md:text-base">
+        تابع أحدث الأخبار والإعلانات والأنشطة الخاصة بنادي الصيد الرياضي بالمحلة الكبرى.
+      </p>
+    </div>
+
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+      <!-- الخبر الأول -->
+      <article class="rounded-2xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden flex flex-col">
+
+        <div class="h-52 bg-[#071529] flex items-center justify-center text-slate-400 text-sm">
+          <span>مكان صورة الخبر</span>
+        </div>
+
+        <div class="p-5 flex-1 flex flex-col">
+          <span class="text-xs text-amber-400 font-semibold mb-3">
+            أخبار النادي
+          </span>
+
+          <h3 class="text-lg font-bold text-white mb-2">
+            عنوان الخبر الأول
+          </h3>
+
+          <p class="text-sm text-slate-400 leading-7 flex-1">
+            أضف هنا تفاصيل الخبر أو الإعلان الرسمي الخاص بالنادي.
+          </p>
+
+          <div class="border-t border-sky-900/50 mt-4 pt-3">
+            <span class="text-xs text-slate-500">تاريخ النشر: —</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- الخبر الثاني -->
+      <article class="rounded-2xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden flex flex-col">
+
+        <div class="h-52 bg-[#071529] flex items-center justify-center text-slate-400 text-sm">
+          <span>مكان صورة الخبر</span>
+        </div>
+
+        <div class="p-5 flex-1 flex flex-col">
+          <span class="text-xs text-amber-400 font-semibold mb-3">
+            أنشطة وفعاليات
+          </span>
+
+          <h3 class="text-lg font-bold text-white mb-2">
+            عنوان الخبر الثاني
+          </h3>
+
+          <p class="text-sm text-slate-400 leading-7 flex-1">
+            أضف هنا تفاصيل النشاط أو الفعالية التي ينظمها النادي.
+          </p>
+
+          <div class="border-t border-sky-900/50 mt-4 pt-3">
+            <span class="text-xs text-slate-500">تاريخ النشر: —</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- الخبر الثالث -->
+      <article class="rounded-2xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden flex flex-col">
+
+        <div class="h-52 bg-[#071529] flex items-center justify-center text-slate-400 text-sm">
+          <span>مكان صورة الخبر</span>
+        </div>
+
+        <div class="p-5 flex-1 flex flex-col">
+          <span class="text-xs text-amber-400 font-semibold mb-3">
+            إعلانات رسمية
+          </span>
+
+          <h3 class="text-lg font-bold text-white mb-2">
+            عنوان الخبر الثالث
+          </h3>
+
+          <p class="text-sm text-slate-400 leading-7 flex-1">
+            أضف هنا أي إعلانات أو قرارات رسمية ترغب إدارة النادي في نشرها.
+          </p>
+
+          <div class="border-t border-sky-900/50 mt-4 pt-3">
+            <span class="text-xs text-slate-500">تاريخ النشر: —</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+   <!-- مجلس الإدارة -->
+  <section id="board" class="max-w-7xl mx-auto px-4 py-16">
+
+    <div class="text-center mb-12">
+      <span class="text-amber-400 text-sm font-semibold">قيادة النادي</span>
+      <h2 class="text-3xl font-extrabold text-white mt-2">
+        أعضاء مجلس الإدارة
+      </h2>
+      <div class="w-20 h-1 bg-amber-400 mx-auto mt-4 rounded-full"></div>
+      <p class="text-slate-400 text-sm mt-4">
+        مجلس إدارة نادي الصيد الرياضي بالمحلة الكبرى
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center max-w-5xl mx-auto">
+
+      <!-- أمين الصندوق - يسار -->
+      <article class="bg-[#0a1d38] border border-sky-900/60 rounded-2xl overflow-hidden
+                        transition duration-300 hover:border-amber-400/50">
+
+        <div class="h-1 bg-amber-400"></div>
+
+        <div class="p-5 text-center">
+          <div class="bg-[#071529] rounded-xl overflow-hidden mb-5">
+            <img src="assets/السمان2.png" alt="أمين الصندوق" class="w-full h-64 object-contain">
+          </div>
+
+          <span class="text-amber-400 text-xs font-semibold">
+            أمين الصندوق
+          </span>
+
+          <h3 class="text-white text-xl font-bold mt-2">
+            مأمون السمان
+          </h3>
+        </div>
+      </article>
+
+      <!-- رئيس مجلس الإدارة - المنتصف -->
+      <article class="bg-[#0a1d38] border border-amber-400/60 rounded-2xl overflow-hidden
+                        shadow-xl shadow-amber-900/10 md:scale-105">
+
+        <div class="h-1.5 bg-amber-400"></div>
+
+        <div class="p-5 text-center">
+          <div class="bg-[#071529] rounded-xl overflow-hidden mb-5">
+            <img src="assets/شحاته2.png" alt="رئيس مجلس الإدارة" class="w-full h-72 object-contain">
+          </div>
+
+          <span class="text-amber-400 text-sm font-bold">
+            رئيس مجلس الإدارة
+          </span>
+
+          <h3 class="text-white text-2xl font-extrabold mt-2">
+            محمود شحاته
+          </h3>
+        </div>
+      </article>
+
+      <!-- نائب الرئيس - يمين -->
+      <article class="bg-[#0a1d38] border border-sky-900/60 rounded-2xl overflow-hidden
+                        transition duration-300 hover:border-amber-400/50">
+
+        <div class="h-1 bg-amber-400"></div>
+
+        <div class="p-5 text-center">
+          <div class="bg-[#071529] rounded-xl overflow-hidden mb-5">
+            <img src="assets/الجندي 2.png" alt="نائب رئيس مجلس الإدارة" class="w-full h-64 object-contain">
+          </div>
+
+          <span class="text-amber-400 text-xs font-semibold">
+            نائب رئيس مجلس الإدارة
+          </span>
+
+          <h3 class="text-white text-xl font-bold mt-2">
+            مصطفى الجندي
+          </h3>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+
+  <!-- الرياضات والمرافق -->
+  <section id="sports" class="max-w-7xl mx-auto px-4 py-14 border-b border-sky-950">
+    <div class="mb-8">
+      <h2 class="text-2xl md:text-3xl font-extrabold text-white inline-block pb-2 border-b-2 border-amber-400">
+        الرياضات والمرافق
+      </h2>
+      <p class="text-slate-400 mt-2 text-sm md:text-base">أنشطة ومساحات للأعضاء وأسرهم.</p>
+    </div>
+
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <!-- السباحة -->
+      <article class="rounded-2xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden flex flex-col">
+        <div class="h-52 bg-[#071529] flex items-center justify-center text-slate-400 text-sm">
+          <img src="assets/20240722180358145.jpg" alt="السباحة" class="w-full h-full object-cover" />
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-lg font-bold text-white mb-1.5">السباحة</h3>
+            <p class="text-xs sm:text-sm text-slate-400">السباحة للأعضاء. ستؤكد إدارة النادي تفاصيل المرفق.</p>
+          </div>
+          <button type="button"
+            data-detail="السباحة: أنشطة وحصص السباحة للأعضاء، وتُعلن الإدارة المواعيد والتفاصيل الرسمية."
+            class="detail-btn mt-4 text-right text-xs font-semibold text-sky-300 hover:text-amber-300">
+            عرض التفاصيل ←
+          </button>
+        </div>
+      </article>
+
+      <!-- كرة القدم -->
+      <article class="rounded-2xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden flex flex-col">
+        <div class="h-52 bg-[#071529] flex items-center justify-center text-slate-400 text-sm">
+          <img src="assets/kora2.jpg" alt="كرة القدم" class="w-full h-full object-cover" />
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-lg font-bold text-white mb-1.5">كرة القدم</h3>
+            <p class="text-xs sm:text-sm text-slate-400">أنشطة كرة القدم للأعضاء. ستؤكد إدارة النادي التفاصيل.</p>
+          </div>
+          <button type="button" data-detail="كرة القدم: تدريبات وأنشطة كرة القدم للأعضاء وفق جدول إدارة النادي."
+            class="detail-btn mt-4 text-right text-xs font-semibold text-sky-300 hover:text-amber-300">
+            عرض التفاصيل ←
+          </button>
+        </div>
+      </article>
+
+      <!-- الجيم واللياقة البدنية -->
+      <article class="rounded-2xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden flex flex-col">
+        <div class="h-52 bg-[#071529] flex items-center justify-center text-slate-400 text-sm">
+          <!-- <img src="images/gym.jpg" alt="الجيم واللياقة البدنية" class="w-full h-full object-cover" /> -->
+          <span>COMMING SOON</span>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-lg font-bold text-white mb-1.5">الجيم واللياقة البدنية</h3>
+            <p class="text-xs sm:text-sm text-slate-400">اللياقة البدنية والتدريب للأعضاء. ستؤكد إدارة النادي التفاصيل.
+            </p>
+          </div>
+          <button type="button" data-detail="الجيم واللياقة البدنية: برامج التدريب واللياقة البدنية للأعضاء."
+            class="detail-btn mt-4 text-right text-xs font-semibold text-sky-300 hover:text-amber-300">
+            عرض التفاصيل ←
+          </button>
+        </div>
+      </article>
+
+      <!-- المرافق الاجتماعية والترفيهية -->
+      <article class="rounded-2xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden flex flex-col">
+        <div class="h-52 bg-[#071529] overflow-hidden">
+          <!-- ضع مسار صورة التراس/البرجولات هنا -->
+          <img src="assets/unnamed (4).webp" alt="المرافق الاجتماعية والترفيهية" class="w-full h-full object-cover"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="hidden w-full h-full items-center justify-center text-slate-400 text-sm">مكان الصورة</div>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between">
+          <div>
+            <h3 class="text-lg font-bold text-white mb-1.5">المرافق الاجتماعية والترفيهية</h3>
+            <p class="text-xs sm:text-sm text-slate-400">تراسات وبرجولات مفتوحة وصالات داخلية يجتمع فيها الأعضاء وأسرهم.
+            </p>
+          </div>
+          <button type="button"
+            data-detail="المرافق الاجتماعية والترفيهية: تراسات وبرجولات مفتوحة وصالات داخلية مناسبة للعائلات والأعضاء."
+            class="detail-btn mt-4 text-right text-xs font-semibold text-sky-300 hover:text-amber-300">
+            عرض التفاصيل ←
+          </button>
+        </div>
+      </article>
+    </div>
+
+    <p id="facilityNotice" class="mt-5 text-sm text-amber-300 min-h-5"></p>
+  </section>
+
+  <!-- الفعاليات مع الفلاتر -->
+  <section id="events" class="max-w-7xl mx-auto px-4 py-14 border-b border-sky-950">
+    <div class="mb-6">
+      <h2 class="text-2xl md:text-3xl font-extrabold text-white inline-block pb-2 border-b-2 border-amber-400">
+        الفعاليات
+      </h2>
+      <p class="text-slate-400 mt-2 text-sm md:text-base">بطولات وأنشطة النادي والمناسبات الاجتماعية.</p>
+    </div>
+
+    <div class="flex flex-wrap gap-2 mb-8" id="eventFilters">
+      <button type="button" data-filter="all"
+        class="filter-btn active px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-sky-600 text-white">الكل</button>
+      <button type="button" data-filter="sports"
+        class="filter-btn px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-[#0b2140] text-slate-200 hover:bg-sky-900">بطولات
+        رياضية</button>
+      <button type="button" data-filter="club"
+        class="filter-btn px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-[#0b2140] text-slate-200 hover:bg-sky-900">أنشطة
+        النادي</button>
+      <button type="button" data-filter="social"
+        class="filter-btn px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-[#0b2140] text-slate-200 hover:bg-sky-900">مناسبات
+        اجتماعية</button>
+    </div>
+
+    <div class="grid gap-6 md:grid-cols-3">
+      <article data-category="sports"
+        class="event-card rounded-2xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden">
+        <div class="relative h-52 bg-[#071529] flex items-center justify-center text-slate-400 text-sm">
+          <span>مكان الصورة</span>
+          <span
+            class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-sky-600 text-white text-xs font-bold leading-tight text-center">15<br />يناير</span>
+        </div>
+        <div class="p-5">
+          <div class="flex items-center gap-2 text-xs mb-2">
+            <span class="text-sky-300 font-semibold">بطولات رياضية</span>
+            <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300">محتوى تجريبي</span>
+          </div>
+          <h3 class="font-bold text-white mb-1">فعالية تجريبية: بطولة رياضية</h3>
+          <p class="text-xs text-slate-400">مكان وصف البطولة الرياضية عند الإعلان عنها رسمياً.</p>
+        </div>
+      </article>
+
+      <article data-category="club"
+        class="event-card rounded-2xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden">
+        <div class="relative h-52 bg-[#071529] flex items-center justify-center text-slate-400 text-sm">
+          <span>مكان الصورة</span>
+          <span
+            class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-sky-600 text-white text-xs font-bold leading-tight text-center">29<br />يناير</span>
+        </div>
+        <div class="p-5">
+          <div class="flex items-center gap-2 text-xs mb-2">
+            <span class="text-sky-300 font-semibold">أنشطة النادي</span>
+            <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300">محتوى تجريبي</span>
+          </div>
+          <h3 class="font-bold text-white mb-1">فعالية تجريبية: نشاط للنادي</h3>
+          <p class="text-xs text-slate-400">مكان وصف نشاط النادي عند الإعلان عنه رسمياً.</p>
+        </div>
+      </article>
+
+      <article data-category="social"
+        class="event-card rounded-2xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden">
+        <div class="relative h-52 bg-[#071529] flex items-center justify-center text-slate-400 text-sm">
+          <span>مكان الصورة</span>
+          <span
+            class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-sky-600 text-white text-xs font-bold leading-tight text-center">12<br />فبراير</span>
+        </div>
+        <div class="p-5">
+          <div class="flex items-center gap-2 text-xs mb-2">
+            <span class="text-sky-300 font-semibold">مناسبات اجتماعية</span>
+            <span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300">محتوى تجريبي</span>
+          </div>
+          <h3 class="font-bold text-white mb-1">فعالية تجريبية: مناسبة اجتماعية</h3>
+          <p class="text-xs text-slate-400">مكان وصف المناسبة الاجتماعية عند الإعلان عنها رسمياً.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- الإنجازات -->
+  <section id="achievements" class="max-w-7xl mx-auto px-4 py-14 border-b border-sky-950">
+    <div class="mb-6">
+      <h2 class="text-2xl md:text-3xl font-extrabold text-white inline-block pb-2 border-b-2 border-amber-400">
+        الإنجازات
+      </h2>
+      <p class="text-slate-400 mt-2 text-sm md:text-base">ألقاب ونتائج موثقة.</p>
+    </div>
+
+    <div class="rounded-2xl bg-[#091b34] border border-sky-900/60 p-10 text-center">
+      <div class="text-3xl mb-3 text-amber-400">🏆</div>
+      <h3 class="text-lg font-bold text-white mb-1">ستظهر الإنجازات الموثقة هنا</h3>
+      <p class="text-xs sm:text-sm text-slate-400 mb-5">ننشر فقط الإنجازات التي تؤكدها إدارة النادي. تابعونا قريباً.</p>
+      <a href="#contact"
+        class="inline-block px-5 py-2 rounded-lg border border-sky-700/70 bg-[#0d2445] hover:bg-sky-900 text-xs sm:text-sm font-semibold text-white transition">
+        تواصل مع النادي
+      </a>
+    </div>
+  </section>
+
+  <!-- معرض الصور -->
+  <section id="gallery" class="max-w-7xl mx-auto px-4 py-14 border-b border-sky-950">
+    <div class="mb-6">
+      <h2 class="text-2xl md:text-3xl font-extrabold text-white inline-block pb-2 border-b-2 border-amber-400">
+        معرض الصور
+      </h2>
+      <p class="text-slate-400 mt-2 text-sm md:text-base">لحظات وأماكن من داخل النادي.</p>
+    </div>
+
+    <div class="flex flex-wrap gap-2 mb-8" id="galleryFilters">
+      <button type="button" data-gallery="all"
+        class="g-filter-btn active px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-sky-600 text-white">الكل</button>
+      <button type="button" data-gallery="entrance"
+        class="g-filter-btn px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-[#0b2140] text-slate-200 hover:bg-sky-900">المدخل
+        واللافتات</button>
+      <button type="button" data-gallery="terraces"
+        class="g-filter-btn px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-[#0b2140] text-slate-200 hover:bg-sky-900">التراسات
+        والحدائق</button>
+      <button type="button" data-gallery="indoor"
+        class="g-filter-btn px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-[#0b2140] text-slate-200 hover:bg-sky-900">المساحات
+        الداخلية</button>
+    </div>
+
+    <!-- غيّر مسارات الصور لتطابق ملفاتك داخل مجلد الصور -->
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <figure data-gcat="terraces"
+        class="gallery-item rounded-xl overflow-hidden border border-sky-900/60 bg-[#091b34] aspect-[16/10]">
+        <img src="assets/unnamed.webp" alt="تراس النادي والمساحات الخضراء"
+          class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+      </figure>
+      <figure data-gcat="entrance"
+        class="gallery-item rounded-xl overflow-hidden border border-sky-900/60 bg-[#091b34] aspect-[16/10]">
+        <img src="assets/WhatsApp Image 2026-12-18 at 12.38.30 AM.jpeg" alt="لافتة نادي الصيد الرياضي بالمحلة الكبرى"
+          class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+      </figure>
+      <figure data-gcat="terraces"
+        class="gallery-item rounded-xl overflow-hidden border border-sky-900/60 bg-[#091b34] aspect-[16/10]">
+        <img src="assets/WhatsApp Image 2026-12-18 at 12.38.31 AM (1).jpeg" alt="مدخل وجلسات النادي"
+          class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+      </figure>
+      <figure data-gcat="terraces"
+        class="gallery-item rounded-xl overflow-hidden border border-sky-900/60 bg-[#091b34] aspect-[16/10]">
+        <img src="assets/main.jpg" alt="إضاءة المساء والبرجولات"
+          class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+      </figure>
+      <figure data-gcat="terraces"
+        class="gallery-item rounded-xl overflow-hidden border border-sky-900/60 bg-[#091b34] aspect-[16/10]">
+        <img src="assets/kora2.jpg" alt="مظلات وجلسات خارجية"
+          class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+      </figure>
+      <figure data-gcat="indoor"
+        class="gallery-item rounded-xl overflow-hidden border border-sky-900/60 bg-[#091b34] aspect-[16/10]">
+        <img src="assets/unnamed (2).webp" alt="الصالة الداخلية"
+          class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+      </figure>
+      <figure data-gcat="indoor"
+        class="gallery-item rounded-xl overflow-hidden border border-sky-900/60 bg-[#091b34] aspect-[16/10]">
+        <img src="assets/unnamed (1).webp" alt="الصالة الداخلية"
+          class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+      </figure>
+      <figure data-gcat="indoor"
+        class="gallery-item rounded-xl overflow-hidden border border-sky-900/60 bg-[#091b34] aspect-[16/10]">
+        <img src="assets/unnamed (3).webp" alt="الصالة الداخلية"
+          class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+      </figure>
+      <figure data-gcat="indoor"
+        class="gallery-item rounded-xl overflow-hidden border border-sky-900/60 bg-[#091b34] aspect-[16/10]">
+        <img src="assets/kora.jpg" alt="الصالة الداخلية"
+          class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+      </figure>
+      <figure data-gcat="indoor"
+        class="gallery-item rounded-xl overflow-hidden border border-sky-900/60 bg-[#091b34] aspect-[16/10]">
+        <img src="assets/52.webp" alt="الصالة الداخلية"
+          class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+      </figure>
+      <figure data-gcat="indoor"
+        class="gallery-item rounded-xl overflow-hidden border border-sky-900/60 bg-[#091b34] aspect-[16/10]">
+        <img src="assets/images.jpg" alt="الصالة الداخلية"
+          class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+      </figure>
+      <figure data-gcat="indoor"
+        class="gallery-item rounded-xl overflow-hidden border border-sky-900/60 bg-[#091b34] aspect-[16/10]">
+        <img src="assets/kora1.jpg" alt="الصالة الداخلية"
+          class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+      </figure>
+      <figure data-gcat="indoor"
+        class="gallery-item rounded-xl overflow-hidden border border-sky-900/60 bg-[#091b34] aspect-[16/10]">
+        <img src="assets/20240722180358145.jpg" alt="الصالة الداخلية"
+          class="w-full h-full object-cover hover:scale-105 transition duration-300" />
+      </figure>
+    </div>
+  </section>
+
+
+ 
+
+  <!-- العضوية والأسئلة الشائعة -->
+  <section id="membership" class="max-w-7xl mx-auto px-4 py-14 border-b border-sky-950">
+    <div class="grid gap-10 lg:grid-cols-2 items-start">
+      <!-- الأسئلة الشائعة -->
+      <div>
+        <h3 class="text-xl font-bold text-white mb-5">الأسئلة الشائعة</h3>
+        <div class="space-y-3" id="faqList">
+          <div class="rounded-xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden">
+            <button type="button"
+              class="faq-btn w-full px-4 py-3.5 text-right flex items-center justify-between text-sm font-semibold text-white">
+              <span>كيف أصبح عضواً؟</span>
+              <span class="faq-icon text-sky-300">⌄</span>
+            </button>
+            <div class="faq-body hidden px-4 pb-4 text-xs sm:text-sm text-slate-300">
+              تواصل مع إدارة النادي للاستفسار عن الشروط والإجراءات المعتمدة للتقديم على العضوية.
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden">
+            <button type="button"
+              class="faq-btn w-full px-4 py-3.5 text-right flex items-center justify-between text-sm font-semibold text-white">
+              <span>ما رسوم العضوية؟</span>
+              <span class="faq-icon text-sky-300">⌄</span>
+            </button>
+            <div class="faq-body hidden px-4 pb-4 text-xs sm:text-sm text-slate-300">
+              تُحدد وتُؤكد الرسوم والفئات الحالية رسمياً من خلال إدارة النادي.
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden">
+            <button type="button"
+              class="faq-btn w-full px-4 py-3.5 text-right flex items-center justify-between text-sm font-semibold text-white">
+              <span>هل يمكن لأسرتي استخدام النادي؟</span>
+              <span class="faq-icon text-sky-300">⌄</span>
+            </button>
+            <div class="faq-body hidden px-4 pb-4 text-xs sm:text-sm text-slate-300">
+              نعم، النادي مكان للأعضاء وأسرهم ويمكن الاستفسار عن تفاصيل عضوية الأسرة من الإدارة.
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden">
+            <button type="button"
+              class="faq-btn w-full px-4 py-3.5 text-right flex items-center justify-between text-sm font-semibold text-white">
+              <span>ما المرافق التي يستخدمها الأعضاء؟</span>
+              <span class="faq-icon text-sky-300">⌄</span>
+            </button>
+            <div class="faq-body hidden px-4 pb-4 text-xs sm:text-sm text-slate-300">
+              تشمل المرافق الرياضية والاجتماعية والترفيهية حسب القواعد المنظمة لكل نشاط.
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-[#0a1d38] border border-sky-900/60 overflow-hidden">
+            <button type="button"
+              class="faq-btn w-full px-4 py-3.5 text-right flex items-center justify-between text-sm font-semibold text-white">
+              <span>كيف أطرح سؤالاً آخر؟</span>
+              <span class="faq-icon text-sky-300">⌄</span>
+            </button>
+            <div class="faq-body hidden px-4 pb-4 text-xs sm:text-sm text-slate-300">
+              يمكنك إرسال سؤالك مباشرة عبر نموذج «تواصل معنا» أسفل الصفحة.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- تواصل معنا -->
+  <section id="contact" class="max-w-7xl mx-auto px-4 py-14">
+    <div class="mb-8">
+      <h2 class="text-2xl md:text-3xl font-extrabold text-white inline-block pb-2 border-b-2 border-amber-400">
+        تواصل معنا
+      </h2>
+      <p class="text-slate-400 mt-2 text-sm md:text-base">لديك سؤال عن النادي أو العضوية؟ راسلنا.</p>
+    </div>
+
+    <div class="grid gap-8 lg:grid-cols-2 items-start">
+      <!-- نموذج الرسالة -->
+
+      <form id="contactForm"
+        class="w-full min-w-0 rounded-2xl bg-[#0a1d38] border border-sky-900/60 p-4 sm:p-6 md:p-7 space-y-4">
+
+        <h3 class="text-lg font-bold text-white mb-2">
+          أرسل رسالة
+        </h3>
+
+        <!-- الاسم -->
+        <div>
+          <label for="fullName" class="block text-xs sm:text-sm font-medium text-slate-200 mb-1.5">
+            الاسم الكامل
+          </label>
+
+          <input id="fullName" type="text" required placeholder="اسمك"
+            class="w-full min-w-0 rounded-lg bg-[#071529] border border-sky-900/80 px-3.5 py-3 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-sky-500" />
+        </div>
+
+        <!-- البريد الإلكتروني -->
+        <div>
+          <label for="email" class="block text-xs sm:text-sm font-medium text-slate-200 mb-1.5">
+            البريد الإلكتروني
+          </label>
+
+          <input id="email" type="email" required placeholder="name@example.com"
+            class="w-full min-w-0 rounded-lg bg-[#071529] border border-sky-900/80 px-3.5 py-3 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-sky-500" />
+        </div>
+
+        <!-- الرسالة -->
+        <div>
+          <label for="message" class="block text-xs sm:text-sm font-medium text-slate-200 mb-1.5">
+            الرسالة
+          </label>
+
+          <textarea id="message" rows="4" required placeholder="كيف يمكننا مساعدتك؟"
+            class="w-full min-w-0 rounded-lg bg-[#071529] border border-sky-900/80 px-3.5 py-3 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-sky-500 resize-y"></textarea>
+        </div>
+
+        <!-- زر إرسال الرسالة -->
+        <button type="submit"
+          class="w-full sm:w-auto px-6 py-3 rounded-lg bg-sky-600 hover:bg-sky-500 text-sm font-semibold text-white transition">
+          إرسال الرسالة
+        </button>
+
+        <p id="formFeedback" class="text-xs text-amber-300 min-h-4">
+          الرسائل لا تُسلَّم بعد. يلزم الربط بخادم لاستلامها.
+        </p>
+
+        <!-- التواصل الاجتماعي -->
+        <div class="border-t border-sky-900/60 pt-5 mt-5">
+
+          <div class="text-sm font-semibold text-white mb-3">
+            تابعنا وتواصل معنا
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/nadY.alsayd.Elreyady/?locale=ar_AR" target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-lg bg-[#1877F2]/10 border border-[#1877F2]/30 text-blue-400 hover:bg-[#1877F2]/20 transition">
+
+              <i class="fab fa-facebook-f"></i>
+              <span class="text-sm font-semibold">Facebook</span>
+            </a>
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/20XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+              class="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-lg bg-green-500/10 border border-green-500/30 text-green-400 hover:bg-green-500/20 transition">
+
+              <i class="fab fa-whatsapp"></i>
+              <span class="text-sm font-semibold">WhatsApp</span>
+            </a>
+
+          </div>
+        </div>
+
+      </form>
+
+
+
+      <div class="rounded-2xl bg-[#0a1d38] border border-sky-900/60 p-5 md:p-8 text-center">
+
+        <div class="font-bold text-sm text-white mb-4">
+          الموقع على الخريطة
+        </div>
+
+        <div class="w-full overflow-hidden rounded-xl border border-sky-800/50">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3421.6671726600016!2d31.1706215!3d30.95185880000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f7bb580edbc6f9%3A0x83199d2bd50ea38f!2sMahala%20Shooting%20club!5e0!3m2!1sen!2seg!4v1797582957996!5m2!1sen!2seg"
+            class="w-full h-[280px] md:h-[350px] lg:h-[400px] block" style="border:0;" allowfullscreen loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="border-t border-sky-900/60 bg-[#05101f] pt-12 pb-6">
+    <div class="max-w-7xl mx-auto px-4 grid gap-8 md:grid-cols-3 pb-10 border-b border-sky-950 text-sm">
+      <div>
+        <div class="flex items-center gap-3 mb-3">
+          <img src="assets/logo.png" alt="شعار النادي"
+            class="w-10 h-10 rounded-full object-cover border border-amber-400/60 bg-sky-950" />
+          <div>
+            <div class="font-bold text-white">نادي الصيد الرياضي بالمحلة الكبرى</div>
+            <div class="text-xs text-sky-300/80">EL-SAID SPORTING CLUB</div>
+          </div>
+        </div>
+        <p class="text-xs text-slate-400 leading-relaxed mb-4">
+          مجتمع رياضي واجتماعي يجمع أعضاءه وأسرهم.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">روابط سريعة</h4>
+        <ul class="space-y-2 text-xs text-slate-300">
+          <li><a href="#home" class="hover:text-amber-400">الرئيسية</a></li>
+          <li><a href="#about" class="hover:text-amber-400">عن النادي</a></li>
+          <li><a href="#news" class="hover:text-amber-400">الأخبار</a></li>
+          <li><a href="#board" class="hover:text-amber-400">مجلس الإدارة</a></li>
+          <li><a href="#sports" class="hover:text-amber-400">الرياضات والمرافق</a></li>
+          <li><a href="#events" class="hover:text-amber-400">الفعاليات</a></li>
+          <li><a href="#gallery" class="hover:text-amber-400">معرض الصور</a></li>
+          <li><a href="#membership" class="hover:text-amber-400">العضوية</a></li>
+          <li><a href="#contact" class="hover:text-amber-400">تواصل معنا</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">تواصل معنا</h4>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 pt-6 text-center text-xs text-slate-400">
+      © <span id="copyYear">2026</span> نادي الصيد الرياضي بالمحلة الكبرى. جميع الحقوق محفوظة.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
